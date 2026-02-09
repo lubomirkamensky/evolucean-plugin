@@ -1,0 +1,11 @@
+{
+  "name": "evolucean",
+  "version": "0.1.0",
+  "description": "Interaktivní learning playground pro knihu Síla jazyka. WOOP cyklus, Knowledge Base, Blueprinting a Reflexe pro učení a růst.",
+  "author": {
+    "name": "Lubomír Kamenský",
+    "email": "lubomir@kamensky.cz"
+  },
+  "license": "MIT",
+  "keywords": ["learning", "woop", "knowledge-base", "blueprint", "reflection", "síla-jazyka"]
+}
